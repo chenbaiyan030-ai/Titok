@@ -35,13 +35,13 @@ Fork it → add one free key → pick your keywords → GitHub Actions watches t
 
 <!--TRENDWATCH:START-->
 
-### 📊 Live trends - updated 2026-12-06 21:03 UTC
+### 📊 Live trends - updated 2026-12-08 02:45 UTC
 
 <img src="reports/latest.svg" alt="Latest TrendWatch trends" width="600">
 
 **🚀 Breakouts on the watchlist**
 
-- 🚀 **vibe coding** is breaking out on tiktok: +354% over 7D  (1M +26%)
+- 🚀 **vibe coding** is breaking out on tiktok: +206% over 7D  (1M +3471%)
 
 <sub>Auto-updated by TrendWatch · powered by [Trends MCP](https://www.trendsmcp.ai)</sub>
 
